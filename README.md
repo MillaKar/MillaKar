@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-Moikka! Olen LAB-ammattikorkeakoulun  2. lukuvuoden opiskelija. 
+Moikka! Olen Milla Karjalainen, LAB-ammattikorkeakoulun  2. lukuvuoden opiskelija. 
